@@ -28,5 +28,9 @@ Route::middleware(['auth'])
         Route::resource('films', FilmController::class);
     });
 
+Route::get('/esercizio', function () {
+    return view('esercizio');
+});
+
 
 require __DIR__.'/auth.php';
