@@ -1,0 +1,120 @@
+:root {
+    --sw-bg: #050b1a;
+    --sw-surface: #0b1730;
+    --sw-border: #1c3a6b;
+    --sw-cyan: #4fd8ff;
+    --sw-cyan-soft: #9fe8ff;
+    --sw-text: #e6f1ff;
+    --sw-muted: #8aa3c7;
+    --header-height: 66px;
+}
+
+body {
+    --bs-body-bg: var(--sw-bg);
+    --bs-body-color: var(--sw-text);
+    --bs-body-font-family: 'Exo 2', sans-serif;
+    background-color: var(--sw-bg);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.navbar-brand {
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 0.05em;
+}
+
+a {
+    color: var(--sw-cyan);
+}
+
+a:hover {
+    color: var(--sw-cyan-soft);
+}
+
+.card {
+    --bs-card-bg: var(--sw-surface);
+    --bs-card-border-color: var(--sw-border);
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--sw-cyan);
+    --bs-btn-border-color: var(--sw-cyan);
+    --bs-btn-color: #04101f;
+    --bs-btn-hover-bg: var(--sw-cyan-soft);
+    --bs-btn-hover-border-color: var(--sw-cyan-soft);
+    --bs-btn-hover-color: #04101f;
+    --bs-btn-active-bg: var(--sw-cyan-soft);
+    --bs-btn-active-border-color: var(--sw-cyan-soft);
+    --bs-btn-active-color: #04101f;
+}
+
+/* Pulsante "Dettagli": contorno sottile, sfondo appena accennato, si illumina al passaggio */
+.btn-holo {
+    --bs-btn-color: var(--sw-cyan);
+    --bs-btn-bg: rgba(79, 216, 255, 0.08);
+    --bs-btn-border-color: var(--sw-border);
+    --bs-btn-hover-color: #04101f;
+    --bs-btn-hover-bg: var(--sw-cyan);
+    --bs-btn-hover-border-color: var(--sw-cyan);
+    --bs-btn-active-color: #04101f;
+    --bs-btn-active-bg: var(--sw-cyan-soft);
+    --bs-btn-active-border-color: var(--sw-cyan-soft);
+    --bs-btn-focus-shadow-rgb: 79, 216, 255;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    border-radius: 50rem;
+    padding-inline: 1rem;
+}
+
+.btn-holo:hover {
+    box-shadow: 0 0 14px rgba(79, 216, 255, 0.45);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.hero {
+    position: relative;
+    min-height: calc(100vh - var(--header-height));
+    min-height: calc(100dvh - var(--header-height));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.hero-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(5, 11, 26, 0.55), rgba(5, 11, 26, 0.9));
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.section-card {
+    transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.section-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--sw-cyan);
+    box-shadow: 0 0 18px rgba(79, 216, 255, 0.25);
+}
